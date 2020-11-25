@@ -8,4 +8,4 @@ Algunas organizaciones ubican el riesgo de TI dentro de los riesgos operativos, 
 
 GRCbit software cuenta con el módulo Clasificación Riesgo (Inventario → Clasificación Riesgo), en el cual se pueden definir la clasificación de riesgo de acuerdo a las necesidades de la organización.
 
-[**Clasificación Riesgo**](http://ec2-18-236-235-7.us-west-2.compute.amazonaws.com/grcdemo01/deafult/ClasificacionRiesgo)
+[**Clasificación Riesgo**](http://ec2-18-236-235-7.us-west-2.compute.amazonaws.com/grcdemo01/default/ClasificacionRiesgo)
