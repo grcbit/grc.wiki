@@ -13,4 +13,4 @@ GRCbit software cuenta con un catálogo llamado “Tipo Objetivo” el cual se e
 
 En dicho módulo se encuentran los tipos de objetivos definidos por COSO para establecer un sistema de control interno en la organización.
 
-[**Tipo Objetivo**](http://ec2-18-236-235-7.us-west-2.compute.amazonaws.com/grcdemo01/deafult/TipoObjetivo)
+[**Tipo Objetivo**](http://ec2-18-236-235-7.us-west-2.compute.amazonaws.com/grcdemo01/default/TipoObjetivo)
