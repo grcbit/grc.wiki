@@ -6,4 +6,4 @@ Esta basado en mejores prácticas (COSO, ISO, CVSS, COBIT), en la experiencia en
 
 El sistema tiene modulos base para cubrir cada uno de los puntos especificados en mejores prácticas y modulos adicionales que apoyan las diferentes actividades realizadas.
 
-[**DEMO**](http://ec2-34-215-220-216.us-west-2.compute.amazonaws.com:8001/grcDemo01)
+[**DEMO**](http://ec2-18-236-235-7.us-west-2.compute.amazonaws.com/grcdemo01/)
