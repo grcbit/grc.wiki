@@ -30,4 +30,4 @@ Evitar el Riesgo
 
 GRCbit software cuenta con el módulo Tipo Tratamiento Riesgo (Inventario → Tipo Tratamiento Riesgo), en el cual se pueden definir los tipos de tratamiento que se considerarán en la gestión de riesgos.
 
-[**Tipo Tratamiento Riesgo**](http://ec2-18-236-235-7.us-west-2.compute.amazonaws.com/grcdemo01/TipoTratamientoRiesgo)
+[**Tipo Tratamiento Riesgo**](http://ec2-18-236-235-7.us-west-2.compute.amazonaws.com/grcdemo01/default/TipoTratamientoRiesgo)
